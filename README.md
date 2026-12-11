@@ -1,38 +1,41 @@
-# vue-project
+# 🏗 Contractor-X — Construction Company Website (Vue 3)
 
-This template should help get you started developing with Vue 3 in Vite.
+A multi-page website for a contracting / construction company, built with Vue 3 and Vue Router as a practice project at IT Shaharcha.
 
-## Recommended IDE Setup
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Ant Design Vue](https://img.shields.io/badge/Ant_Design_Vue-0170FE?logo=antdesign&logoColor=white)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Features
 
-## Recommended Browser Setup
+- Pages: Home, About, Blog, Pages, Contact
+- Client-side routing with Vue Router
+- Shared header component
+- State management ready with Pinia, UI components from Ant Design Vue
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🚀 Getting started
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Compile and Minify for Production
+Build for production:
 
-```sh
+```bash
 npm run build
 ```
+
+## 📁 Structure
+
+```
+src/
+├── components/Header.vue
+├── pages/        # Home, About, Blog, Contact, Pages
+├── router/
+└── assets/
+```
+
+## 👤 Author
+
+**Farruxjon Yusupjanov**, full-stack developer · [GitHub](https://github.com/Farruxjon-CODER)
